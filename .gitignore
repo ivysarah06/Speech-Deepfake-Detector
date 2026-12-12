@@ -1,0 +1,47 @@
+
+# Python virtual environments
+speech.venv/
+venv/
+.venv/
+env/
+
+# Generated training feature batches
+features_batches/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+
+# Dataset - do not upload the original dataset
+ASVspoof2017_V2_train/
+ASVspoof2017_V2_dev/
+ASVspoof2017_V2_eval/
+
+# Generated temporary results
+temp/
+tmp/
